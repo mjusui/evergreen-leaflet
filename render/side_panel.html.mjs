@@ -39,10 +39,9 @@ const scss=new Success()
   .classify('button', 'padding: 0.2rem', 'border-radius: 0.2rem', 'font-weight: bold',
     '--font-size: 0.8rem', 'min-width: calc(1lh + 0.4rem)', 'cursor: pointer' )
   //.classify('button-sign', '--font-size: 1rem')
-  .classify('nice', 'width: max-content')
   .classify('warn-emoji', 'content: "⚠️ "')
   .classify('info-emoji', 'content: "ℹ️ "')
-  .classify('nice-emoji', 'content: "✅ "', 'position: static; display: inline-block')
+  .classify('nice-emoji', 'content: "✅ "')
   .classify('input', 'min-width: 70vw',  'max-width: 70vw', 'font-weight: normal')
   .classify('textarea', 'min-height: calc(0.4rem + var(--cols) * 1rem)', 'max-height: 20vh', 'resize: none')
   .classify('color0', `background: linear-gradient(135deg, rgba(20, 130, 85, 1.0) 0%,
