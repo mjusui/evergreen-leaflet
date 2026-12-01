@@ -321,7 +321,7 @@ console.log( (html`<!DOCTYOE html>
 
           <table>
             <tbody>
-              <tr>
+              <tr class='row-start'>
                 <td class='nowrap' style='--font-size: 0.6rem'>操作説明: </td>
                 <td style='--font-size: 0.6rem' data-render4='textContent'></td>
               </tr>
