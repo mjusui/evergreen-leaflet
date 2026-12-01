@@ -663,9 +663,9 @@ console.log('vals:', vals);
         const [ warn ]=target.getElementsByClassName('warn');
         warn.textContent=err.message;
 
-        setTimeout(()=>{
+        /* setTimeout(()=>{
           warn.textContent='';
-        }, 7000);
+        }, 7000); */
       }finally{
         buttons.forEach((a, i)=> a.textContent=prevTexts[i]);
       }
@@ -681,6 +681,9 @@ console.log('vals:', vals);
 
     if(onclick_self === 'hide-modal'){
       page.clear('modal');
+    }
+    if(onclick_self === 'clear-warn'){
+      target.textContent='';
     }
     if(onclick_self === 'remove-llm-setting'){
       const { remove, }=target.dataset;
