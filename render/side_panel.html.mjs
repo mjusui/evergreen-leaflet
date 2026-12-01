@@ -4,8 +4,8 @@ import { html, Success, } from '../bronze/templ/html/index.mjs';
 const scss=new Success()
   .reset('*', 'color: rgba(55,55,55,1.0)', 'font-family: sans-serif',
     'font-size: var(--font-size, 1rem)', 'opacity: var(--opacity)' )
-  .classify('flex-col', 'max-width: 100%', 'display: flex', 'flex-direction: column', 'gap: 0.5rem')
-  .classify('flex-row', 'max-width: 100%', 'display: flex', 'flex-direction: row', 'gap: 0.5rem', 'align-items: center')
+  .classify('flex-col', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: column', 'gap: 0.5rem')
+  .classify('flex-row', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: row', 'gap: 0.5rem', 'align-items: center')
   .classify('block', 'margin: 0.5rem', 'padding: 0.5rem', 'background-color: rgba(253,253,253,1.0)')
   .classify('border', 'border-style: solid', 'border-width: 1px',
     'border-color: rgba(55,55,55,0.3)' )
@@ -14,7 +14,7 @@ const scss=new Success()
     'border-bottom-style: solid', 'border-bottom-width: 1px', 'border-bottom-color: rgba(55,55,55,0.1)',
     'height: 0', 'width: 100%' )
   .classify('sticky', 'position: sticky').classify('fixed', 'position: fixed')
-  .classify('relative', 'position: relative').classify('absolute', 'position: absolute', 'max-width: none')
+  .classify('relative', 'position: relative').classify('absolute', 'position: absolute')
   .classify('static', 'position: static')
   .classify('pos-top', 'top: 0').classify('pos-bottom', 'bottom: 0')
   .classify('pos-left', 'left: 0').classify('pos-right', 'right: 0')
@@ -427,8 +427,8 @@ console.log( (html`<!DOCTYOE html>
             <div class='margin'></div>
 
             <div class='baloon'>
-              <div class='warn' style='--font-size: 0.8rem'></div>
-              <div class='nice' style='--font-size: 0.8rem'></div>
+              <div class='warn' style='--font-size: 0.8rem; --max-width: none'></div>
+              <div class='nice' style='--font-size: 0.8rem; --max-width: none'></div>
             </div>
 
             <div class='margin'></div>
