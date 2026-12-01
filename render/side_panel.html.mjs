@@ -94,6 +94,7 @@ const scss=new Success()
   .themify('.button-color9-shadow', '.button-color9', 'shadow', 'nowrap')
   //.themify('.button-sign-color1', 'border', 'button', 'color1')
   .themify('pre', 'pre-wrap')
+  .themify('nowrap', 'nowrap')
   .themify('.baloon', 'relative')
   //.themify('.baloon > *', 'absolute', 'block', 'border', 'border-round')
   .themify(html`.baloon > *`, 'absolute', 'hidden', 'nowrap')
@@ -406,7 +407,7 @@ console.log( (html`<!DOCTYOE html>
         data-render1='data-guideid' data-render2='data-stepid'
         data-render9='data-active' data-onclick='open-runs'>
         <div class='row'>
-          <div style='--font-size: 0.8rem; --overflow-wrap: normal;'>(
+          <div class='nowrap' style='--font-size: 0.8rem;'>(
             <span data-render6='textContent'></span>${ ' / '
            }<span data-render7='textContent'></span>
           )</div>
