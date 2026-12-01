@@ -58,6 +58,7 @@ const scss=new Success()
   //  'border-color: rgba(220,220,220,1.0)', 'color: rgba(55,55,55,1.0)', 'color: rgba(220,220,220,1.0)' ) 
   .classify('color9', 'background-color: rgba(55,55,55,0.0)',
    'border-color: rgba(55,55,55,1.0)', 'color: rgba(253,253,253,1.0)', 'color: rgba(55,55,55,1.0)' ) 
+  .classify('colon', 'content: ": "')
   .classify('pre-wrap', 'overflow-wrap: normal', 'white-space: pre-wrap')
   .classify('nowrap', 'overflow-wrap: normal', 'white-space: nowrap')
   .classify('required', html`content: '*'`, 'color: red')
@@ -115,6 +116,7 @@ const scss=new Success()
   .themify('label.required::after', 'required')
   .themify('legend', 'label')
   .themify('summary', 'label')
+  .themify('dt::after', 'colon')
   .themify('.merge', 'merge')
   .themify('.merge-top', 'merge-top')
   .themify('.merge-middle', 'merge-top', 'merge-bottom')
@@ -312,6 +314,11 @@ console.log( (html`<!DOCTYOE html>
       <div class='block-row-shadow' data-render1='data-guideid' data-render2='data-id'>
         <div class='col'>
           <h1 style='--font-size: 0.8rem' data-render3='textContent'></h1>
+          <dl class='row'>
+            <dt style='--font-size: 0.6rem'>操作説明: </dt>
+            <dd style='--font-size: 0.6rem' data-render4='textContent'></dd>
+          </dl>
+
           <div class='row'>
             <label style='--font-size: 0.6rem'>操作説明: </label>
             <div style='--font-size: 0.6rem' data-render4='textContent'></div>
