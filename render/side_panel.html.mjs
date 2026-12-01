@@ -117,7 +117,6 @@ const scss=new Success()
   .themify('legend', 'label')
   .themify('summary', 'label')
   .themify('dt', 'nowrap')
-  .themify('dt::after', 'colon')
   .themify('.merge', 'merge')
   .themify('.merge-top', 'merge-top')
   .themify('.merge-middle', 'merge-top', 'merge-bottom')
@@ -315,23 +314,19 @@ console.log( (html`<!DOCTYOE html>
       <div class='block-row-shadow' data-render1='data-guideid' data-render2='data-id'>
         <div class='col'>
           <h1 style='--font-size: 0.8rem' data-render3='textContent'></h1>
-          <dl class='row'>
+          <dl>
             <dt style='--font-size: 0.6rem'>操作説明: </dt>
             <dd style='--font-size: 0.6rem' data-render4='textContent'></dd>
           </dl>
 
-          <div class='row'>
-            <label style='--font-size: 0.6rem'>操作説明: </label>
-            <div style='--font-size: 0.6rem' data-render4='textContent'></div>
-          </div>
-          <div class='row'>
-            <label style='--font-size: 0.6rem'>取得する値: </label>
-            <div style='--font-size: 0.6rem' data-render5='textContent'></div>
-          </div>
-          <div class='row'>
-            <label style='--font-size: 0.6rem'>生成するテキスト: </label>
-            <div style='--font-size: 0.6rem' data-render6='textContent'></div>
-          </div>
+          <dl>
+            <dt style='--font-size: 0.6rem'>取得する値: </dt>
+            <dd style='--font-size: 0.6rem' data-render5='textContent'></dd>
+          </dl>
+          <dl>
+            <dt style='--font-size: 0.6rem'>生成するテキスト: </dt>
+            <dd style='--font-size: 0.6rem' data-render6='textContent'></dd>
+          </dl>
         </div>
         <div class='margin'></div>
 
