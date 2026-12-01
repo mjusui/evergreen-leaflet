@@ -6,6 +6,7 @@ const scss=new Success()
     'overflow-wrap: anywhere', 'font-size: var(--font-size, 1rem)', 'opacity: var(--opacity)' )
   .classify('flex-col', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: column', 'gap: 0.5rem')
   .classify('flex-row', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: row', 'gap: 0.5rem', 'align-items: center')
+  .classify('inline', 'display: inline')
   .classify('block', 'margin: 0.5rem', 'padding: 0.5rem', 'background-color: rgba(253,253,253,1.0)')
   .classify('border', 'border-style: solid', 'border-width: 1px',
     'border-color: rgba(55,55,55,0.3)' )
@@ -116,7 +117,7 @@ const scss=new Success()
   .themify('label.required::after', 'required')
   .themify('legend', 'label')
   .themify('summary', 'label')
-  .themify('dt', 'nowrap')
+  .themify('dt', 'inline', 'nowrap').themify('dd', 'inline')
   .themify('.merge', 'merge')
   .themify('.merge-top', 'merge-top')
   .themify('.merge-middle', 'merge-top', 'merge-bottom')
@@ -314,19 +315,19 @@ console.log( (html`<!DOCTYOE html>
       <div class='block-row-shadow' data-render1='data-guideid' data-render2='data-id'>
         <div class='col'>
           <h1 style='--font-size: 0.8rem' data-render3='textContent'></h1>
-          <dl><div>
+          <dl>
             <dt style='--font-size: 0.6rem'>操作説明: </dt>
             <dd style='--font-size: 0.6rem' data-render4='textContent'></dd>
-          </div></dl>
+          </dl>
 
-          <dl><div>
+          <dl>
             <dt style='--font-size: 0.6rem'>取得する値: </dt>
             <dd style='--font-size: 0.6rem' data-render5='textContent'></dd>
-          </div></dl>
-          <dl><div>
+          </dl>
+          <dl>
             <dt style='--font-size: 0.6rem'>生成するテキスト: </dt>
             <dd style='--font-size: 0.6rem' data-render6='textContent'></dd>
-          </div></dl>
+          </dl>
         </div>
         <div class='margin'></div>
 

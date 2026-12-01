@@ -38,7 +38,8 @@ label { /* button */ padding: 0.2rem; border-radius: 0.2rem; font-weight: bold; 
 label.required::after { /* required */ content: '*'; color: red; }
 legend { /* label */ /* button */ padding: 0.2rem; border-radius: 0.2rem; font-weight: bold; --font-size: 0.8rem; min-width: calc(1lh + 0.4rem); cursor: pointer; /* input */ min-width: 70vw; max-width: 70vw; font-weight: normal; /* nowrap */ overflow-wrap: normal; white-space: nowrap; }
 summary { /* label */ /* button */ padding: 0.2rem; border-radius: 0.2rem; font-weight: bold; --font-size: 0.8rem; min-width: calc(1lh + 0.4rem); cursor: pointer; /* input */ min-width: 70vw; max-width: 70vw; font-weight: normal; /* nowrap */ overflow-wrap: normal; white-space: nowrap; }
-dt { /* nowrap */ overflow-wrap: normal; white-space: nowrap; }
+dt { /* inline */ display: inline; /* nowrap */ overflow-wrap: normal; white-space: nowrap; }
+dd { /* inline */ display: inline; }
 .merge { /* merge */ display: flex; }
 .merge-top { /* merge-top */ margin-bottom: 0; border-bottom-width: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
 .merge-middle { /* merge-top */ margin-bottom: 0; border-bottom-width: 0; border-bottom-left-radius: 0; border-bottom-right-radius: 0; /* merge-bottom */ margin-top: 0; border-top-width: 0; border-top-left-radius: 0; border-top-right-radius: 0; }
@@ -219,19 +220,19 @@ footer { /* sticky */ position: sticky; /* pos-bottom */ bottom: 0; /* app-back 
       <div class='block-row-shadow' data-render1='data-guideid' data-render2='data-id'>
         <div class='col'>
           <h1 style='--font-size: 0.8rem' data-render3='textContent'></h1>
-          <dl><div>
+          <dl>
             <dt style='--font-size: 0.6rem'>操作説明: </dt>
             <dd style='--font-size: 0.6rem' data-render4='textContent'></dd>
-          </div></dl>
+          </dl>
 
-          <dl><div>
+          <dl>
             <dt style='--font-size: 0.6rem'>取得する値: </dt>
             <dd style='--font-size: 0.6rem' data-render5='textContent'></dd>
-          </div></dl>
-          <dl><div>
+          </dl>
+          <dl>
             <dt style='--font-size: 0.6rem'>生成するテキスト: </dt>
             <dd style='--font-size: 0.6rem' data-render6='textContent'></dd>
-          </div></dl>
+          </dl>
         </div>
         <div class='margin'></div>
 
