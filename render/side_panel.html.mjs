@@ -7,6 +7,9 @@ const scss=new Success()
   .classify('flex-col', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: column', 'gap: 0.5rem')
   .classify('flex-row', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: row', 'gap: 0.5rem', 'align-items: center')
   .classify('flex-row-start', 'align-items: flex-start')
+  .classify('vertical-top', 'vertical-align: top')
+  .classify('vertical-middle', 'vertical-align: middle')
+  .classify('vertical-bottom', 'vertical-align: bottom')
   .classify('inline', 'display: inline')
   .classify('block', 'margin: 0.5rem', 'padding: 0.5rem', 'background-color: rgba(253,253,253,1.0)')
   .classify('border', 'border-style: solid', 'border-width: 1px',
@@ -95,6 +98,7 @@ const scss=new Success()
   .themify('.button-color9', 'border', 'button', 'color9', 'nowrap')
   .themify('.button-color9-shadow', '.button-color9', 'shadow', 'nowrap')
   //.themify('.button-sign-color1', 'border', 'button', 'color1')
+  .themify('tr', 'vertical-top')
   .themify('pre', 'pre-wrap')
   .themify('.nowrap', 'nowrap')
   .themify('.baloon', 'relative')
@@ -321,15 +325,15 @@ console.log( (html`<!DOCTYOE html>
 
           <table>
             <tbody>
-              <tr class='row-start'>
+              <tr>
                 <td class='nowrap' style='--font-size: 0.6rem'>操作説明: </td>
                 <td style='--font-size: 0.6rem' data-render4='textContent'></td>
               </tr>
-              <tr class='row-start'>
+              <tr>
                 <td class='nowrap' style='--font-size: 0.6rem'>取得する値: </td>
                 <td style='--font-size: 0.6rem' data-render5='textContent'></td>
               </tr>
-              <tr class='row-start'>
+              <tr>
                 <td class='nowrap' style='--font-size: 0.6rem'>生成するテキスト: </td>
                 <td style='--font-size: 0.6rem' data-render6='textContent'></td>
               </tr>
