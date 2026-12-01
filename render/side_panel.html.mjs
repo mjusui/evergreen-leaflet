@@ -3,7 +3,7 @@ import { html, Success, } from '../bronze/templ/html/index.mjs';
 
 const scss=new Success()
   .reset('*', 'color: rgba(55,55,55,1.0)', 'font-family: sans-serif',
-    'font-size: var(--font-size, 1rem)', 'opacity: var(--opacity)' )
+    'overflow-wrap: anywhere', 'font-size: var(--font-size, 1rem)', 'opacity: var(--opacity)' )
   .classify('flex-col', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: column', 'gap: 0.5rem')
   .classify('flex-row', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: row', 'gap: 0.5rem', 'align-items: center')
   .classify('block', 'margin: 0.5rem', 'padding: 0.5rem', 'background-color: rgba(253,253,253,1.0)')
@@ -58,7 +58,8 @@ const scss=new Success()
   //  'border-color: rgba(220,220,220,1.0)', 'color: rgba(55,55,55,1.0)', 'color: rgba(220,220,220,1.0)' ) 
   .classify('color9', 'background-color: rgba(55,55,55,0.0)',
    'border-color: rgba(55,55,55,1.0)', 'color: rgba(253,253,253,1.0)', 'color: rgba(55,55,55,1.0)' ) 
-  .classify('pre-wrap', 'white-space: pre-wrap')
+  .classify('pre-wrap', 'overflow-wrap: normal', 'white-space: pre-wrap')
+  .classify('nowrap', 'overflow-wrap: normal', 'white-space: nowrap')
   .classify('required', html`content: '*'`, 'color: red')
   .classify('hidden', 'display: none')
   .classify('modal-display', 'position: fixed', 'top: 0', 'z-index: 80',
@@ -84,16 +85,16 @@ const scss=new Success()
   .themify('.bar', 'bar', 'flex-row')
   .themify('.margin', 'center', 'middle')
   .themify('button', 'button')
-  .themify('.button-color1', 'border', 'button', 'color1')
-  .themify('.button-color2', 'border', 'button', 'color2')
-  .themify('.button-color3', 'border', 'button', 'color3')
-  .themify('.button-color9', 'border', 'button', 'color9')
-  .themify('.button-color9-shadow', '.button-color9', 'shadow')
+  .themify('.button-color1', 'border', 'button', 'color1', 'nowrap')
+  .themify('.button-color2', 'border', 'button', 'color2', 'nowrap')
+  .themify('.button-color3', 'border', 'button', 'color3', 'nowrap')
+  .themify('.button-color9', 'border', 'button', 'color9', 'nowrap')
+  .themify('.button-color9-shadow', '.button-color9', 'shadow', 'nowrap')
   //.themify('.button-sign-color1', 'border', 'button', 'color1')
   .themify('pre', 'pre-wrap')
   .themify('.baloon', 'relative')
   //.themify('.baloon > *', 'absolute', 'block', 'border', 'border-round')
-  .themify(html`.baloon > *`, 'absolute', 'hidden')
+  .themify(html`.baloon > *`, 'absolute', 'hidden', 'nowrap')
   .themify(html`.baloon > *:not(:empty)`, 'flex-row', 'block', 'border')
 //  .themify('.warn', 'hidden')
 //  .themify('.info', 'hidden')
@@ -427,9 +428,9 @@ console.log( (html`<!DOCTYOE html>
             <div class='margin'></div>
 
             <div class='baloon'>
-              <div class='warn' style='--font-size: 0.8rem; --max-width: none; --overflow-wrap: normal;'
+              <div class='warn' style='--font-size: 0.8rem;'
                 data-onclick='clear-warn'></div>
-              <div class='nice' style='--font-size: 0.8rem; --max-width: none; --overflow-wrap: normal;'></div>
+              <div class='nice' style='--font-size: 0.8rem;'></div>
             </div>
 
             <div class='margin'></div>
