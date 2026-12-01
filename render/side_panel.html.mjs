@@ -14,7 +14,7 @@ const scss=new Success()
     'border-bottom-style: solid', 'border-bottom-width: 1px', 'border-bottom-color: rgba(55,55,55,0.1)',
     'height: 0', 'width: 100%' )
   .classify('sticky', 'position: sticky').classify('fixed', 'position: fixed')
-  .classify('relative', 'position: relative').classify('absolute', 'position: absolute')
+  .classify('relative', 'position: relative').classify('absolute', 'position: absolute', 'max-width: none')
   .classify('static', 'position: static')
   .classify('pos-top', 'top: 0').classify('pos-bottom', 'bottom: 0')
   .classify('pos-left', 'left: 0').classify('pos-right', 'right: 0')
