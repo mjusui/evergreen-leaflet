@@ -474,7 +474,7 @@ console.log('keys:', keys);
       const keys=step.keys.split('\n')
         .map(a => a.trim() ).filter(a => a);
 
-      const [ run: context ]=Starray.getInst('store-run-' + guideid).list();
+      const [ context ]=Starray.getInst('store-run-' + guideid).list();
 
       const [ tab ]=await chrome.tabs.query({
         active: true,
