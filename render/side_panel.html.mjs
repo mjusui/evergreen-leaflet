@@ -314,19 +314,19 @@ console.log( (html`<!DOCTYOE html>
       <div class='block-row-shadow' data-render1='data-guideid' data-render2='data-id'>
         <div class='col'>
           <h1 style='--font-size: 0.8rem' data-render3='textContent'></h1>
-          <dl>
+          <dl><div>
             <dt style='--font-size: 0.6rem'>操作説明: </dt>
             <dd style='--font-size: 0.6rem' data-render4='textContent'></dd>
-          </dl>
+          </div></dl>
 
-          <dl>
+          <dl><div>
             <dt style='--font-size: 0.6rem'>取得する値: </dt>
             <dd style='--font-size: 0.6rem' data-render5='textContent'></dd>
-          </dl>
-          <dl>
+          </div></dl>
+          <dl><div>
             <dt style='--font-size: 0.6rem'>生成するテキスト: </dt>
             <dd style='--font-size: 0.6rem' data-render6='textContent'></dd>
-          </dl>
+          </div></dl>
         </div>
         <div class='margin'></div>
 
