@@ -113,7 +113,7 @@ html`page: {
         const slot=wisdom.append(elem.id, 'template-item-run', [
           guideid, id, nextid, title, desc,
           (idx + 1), items.length,  done, active, style,
-          disabled, url || '(URLなし)', inst, ]);
+          disabled, url || 'URLなし', inst, ]);
 
         if(active){
           const view=slot.lastElementChild;
