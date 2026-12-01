@@ -3,8 +3,7 @@ import { html, Success, } from '../bronze/templ/html/index.mjs';
 
 const scss=new Success()
   .reset('*', 'color: rgba(55,55,55,1.0)', 'font-family: sans-serif',
-    'overflow-wrap: var(--overflow-wrap, anywhere)', 'font-size: var(--font-size, 1rem)',
-    'opacity: var(--opacity)' )
+    'font-size: var(--font-size, 1rem)', 'opacity: var(--opacity)' )
   .classify('flex-col', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: column', 'gap: 0.5rem')
   .classify('flex-row', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: row', 'gap: 0.5rem', 'align-items: center')
   .classify('block', 'margin: 0.5rem', 'padding: 0.5rem', 'background-color: rgba(253,253,253,1.0)')
