@@ -318,6 +318,16 @@ console.log( (html`<!DOCTYOE html>
       <div class='block-row-shadow' data-render1='data-guideid' data-render2='data-id'>
         <div class='col'>
           <h1 style='--font-size: 0.8rem' data-render3='textContent'></h1>
+
+          <table>
+            <tbody>
+              <tr>
+                <td class='nowrap' style='--font-size: 0.6rem'>操作説明: </td>
+                <td style='--font-size: 0.6rem' data-render4='textContent'></td>
+              </tr>
+            </tbody>
+          </table>
+
           <div class='row-start'>
             <div class='nowrap' style='--font-size: 0.6rem'>操作説明: </div>
             <div style='--font-size: 0.6rem' data-render4='textContent'></div>
