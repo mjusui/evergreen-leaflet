@@ -334,7 +334,7 @@ console.log( (html`<!DOCTYOE html>
                 <td style='--font-size: 0.6rem' data-render5='textContent'></td>
               </tr>
               <tr>
-                <td class='nowrap' style='--font-size: 0.6rem'>生成するテキスト: </td>
+                <td class='nowrap' style='--font-size: 0.6rem'>テンプレート: </td>
                 <td style='--font-size: 0.6rem' data-render6='textContent'></td>
               </tr>
             </tbody>
