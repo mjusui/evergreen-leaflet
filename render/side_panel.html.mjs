@@ -428,7 +428,8 @@ console.log( (html`<!DOCTYOE html>
             <div class='margin'></div>
 
             <div class='baloon'>
-              <div class='warn' style='--font-size: 0.8rem; --max-width: none; --overflow-wrap: normal;' data-onclick='clear-warn'></div>
+              <div class='warn' style='--font-size: 0.8rem; --max-width: none; --overflow-wrap: normal;'
+                data-onclick='clear-warn'></div>
               <div class='nice' style='--font-size: 0.8rem; --max-width: none; --overflow-wrap: normal;'></div>
             </div>
 
