@@ -93,9 +93,8 @@ const scss=new Success()
   .themify('pre', 'pre-wrap')
   .themify('.baloon', 'relative')
   //.themify('.baloon > *', 'absolute', 'block', 'border', 'border-round')
-  .themify(html`.baloon > *`, 'absolute', 'hidden')
-  .themify(html`.baloon > *:not(:empty)`, 'flex-row')
-  .themify(html`.baloon > *:not(:empty) > *`, 'flex-row', 'block', 'border')
+  .themify(html`.baloon > *`, 'absolute', 'hidden', 'flex-row', 'block', 'border')
+  .themify(html`.baloon > *:not(:empty)`, 'flex-row', 'block', 'border')
 //  .themify('.warn', 'hidden')
 //  .themify('.info', 'hidden')
 //  .themify('.nice', 'hidden')
@@ -427,10 +426,10 @@ console.log( (html`<!DOCTYOE html>
           <div class='row'>
             <div class='margin'></div>
 
-            <div class='baloon'><div>
+            <div class='baloon'>
               <div class='warn' style='--font-size: 0.8rem'></div>
               <div class='nice' style='--font-size: 0.8rem'></div>
-            </div></div>
+            </div>
 
             <div class='margin'></div>
           </div>
