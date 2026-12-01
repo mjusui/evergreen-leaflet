@@ -6,6 +6,7 @@ const scss=new Success()
     'overflow-wrap: anywhere', 'font-size: var(--font-size, 1rem)', 'opacity: var(--opacity)' )
   .classify('flex-col', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: column', 'gap: 0.5rem')
   .classify('flex-row', 'max-width: var(--max-width, 100%)', 'display: flex', 'flex-direction: row', 'gap: 0.5rem', 'align-items: center')
+  .classify('flex-row-start', 'align-items: flex-start')
   .classify('inline', 'display: inline')
   .classify('block', 'margin: 0.5rem', 'padding: 0.5rem', 'background-color: rgba(253,253,253,1.0)')
   .classify('border', 'border-style: solid', 'border-width: 1px',
@@ -74,6 +75,7 @@ const scss=new Success()
   //.themify(html`body > * > *`, 'any-item')
   .themify('.col', 'flex-col')
   .themify('.row', 'flex-row')
+  .themify('.row-start', 'flex-row', 'flex-row-start')
   .themify('.col-shadow', 'flex-col', 'shadow')
   .themify('.row-shadow', 'flex-row', 'shadow')
   .themify('.col-border', 'flex-col', 'border')
@@ -118,7 +120,7 @@ const scss=new Success()
   .themify('label.required::after', 'required')
   .themify('legend', 'label')
   .themify('summary', 'label')
-  .themify('dt', 'inline', 'nowrap').themify('dd', 'inline')
+  // .themify('dt', 'inline', 'nowrap').themify('dd', 'inline')
   .themify('.merge', 'merge')
   .themify('.merge-top', 'merge-top')
   .themify('.merge-middle', 'merge-top', 'merge-bottom')
@@ -316,19 +318,19 @@ console.log( (html`<!DOCTYOE html>
       <div class='block-row-shadow' data-render1='data-guideid' data-render2='data-id'>
         <div class='col'>
           <h1 style='--font-size: 0.8rem' data-render3='textContent'></h1>
-          <dl>
-            <dt style='--font-size: 0.6rem'>操作説明: </dt>
-            <dd style='--font-size: 0.6rem' data-render4='textContent'></dd>
-          </dl>
+          <div class='row-start'>
+            <div style='--font-size: 0.6rem'>操作説明: </div>
+            <div style='--font-size: 0.6rem' data-render4='textContent'></div>
+          </div>
 
-          <dl>
-            <dt style='--font-size: 0.6rem'>取得する値: </dt>
-            <dd style='--font-size: 0.6rem' data-render5='textContent'></dd>
-          </dl>
-          <dl>
-            <dt style='--font-size: 0.6rem'>生成するテキスト: </dt>
-            <dd style='--font-size: 0.6rem' data-render6='textContent'></dd>
-          </dl>
+          <div clas='row-start'>
+            <div style='--font-size: 0.6rem'>取得する値: </div>
+            <div style='--font-size: 0.6rem' data-render5='textContent'></div>
+          </div>
+          <div clas='row-start'>
+            <div style='--font-size: 0.6rem'>生成するテキスト: </div>
+            <div style='--font-size: 0.6rem' data-render6='textContent'></div>
+          </div>
         </div>
         <div class='margin'></div>
 
@@ -406,7 +408,7 @@ console.log( (html`<!DOCTYOE html>
       <div class='block-col-shadow' data-render10='style'
         data-render1='data-guideid' data-render2='data-stepid'
         data-render9='data-active' data-onclick='open-runs'>
-        <div class='row'>
+        <div class='row-start'>
           <div class='nowrap' style='--font-size: 0.8rem;'>(
             <span data-render6='textContent'></span>${ ' / '
            }<span data-render7='textContent'></span>
