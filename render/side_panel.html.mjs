@@ -325,22 +325,17 @@ console.log( (html`<!DOCTYOE html>
                 <td class='nowrap' style='--font-size: 0.6rem'>操作説明: </td>
                 <td style='--font-size: 0.6rem' data-render4='textContent'></td>
               </tr>
+              <tr class='row-start'>
+                <td class='nowrap' style='--font-size: 0.6rem'>取得する値: </td>
+                <td style='--font-size: 0.6rem' data-render5='textContent'></td>
+              </tr>
+              <tr class='row-start'>
+                <td class='nowrap' style='--font-size: 0.6rem'>生成するテキスト: </td>
+                <td style='--font-size: 0.6rem' data-render6='textContent'></td>
+              </tr>
             </tbody>
           </table>
 
-          <div class='row-start'>
-            <div class='nowrap' style='--font-size: 0.6rem'>操作説明: </div>
-            <div style='--font-size: 0.6rem' data-render4='textContent'></div>
-          </div>
-
-          <div class='row-start'>
-            <div class='nowrap' style='--font-size: 0.6rem'>取得する値: </div>
-            <div style='--font-size: 0.6rem' data-render5='textContent'></div>
-          </div>
-          <div class='row-start'>
-            <div class='nowrap' style='--font-size: 0.6rem'>生成するテキスト: </div>
-            <div style='--font-size: 0.6rem' data-render6='textContent'></div>
-          </div>
         </div>
         <div class='margin'></div>
 
