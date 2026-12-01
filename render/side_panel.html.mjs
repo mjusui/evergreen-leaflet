@@ -428,9 +428,8 @@ console.log( (html`<!DOCTYOE html>
             <div class='margin'></div>
 
             <div class='baloon'>
-              <div class='warn' style='--font-size: 0.8rem;'
-                data-onclick='clear-warn'></div>
-              <div class='nice' style='--font-size: 0.8rem;'></div>
+              <div class='warn' style='--font-size: 0.8rem; --max-width: none;' data-onclick='clear-warn'></div>
+              <div class='nice' style='--font-size: 0.8rem; --max-width: none;'></div>
             </div>
 
             <div class='margin'></div>
