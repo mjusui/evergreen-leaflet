@@ -571,6 +571,7 @@ console.log('keys:', keys);
 console.log('init:', init);
 
       let resp=null;
+      let result=null;
       try{
         let retry=1;
         while(retry){
@@ -580,11 +581,14 @@ console.log('init:', init);
             await new Promise(resl => setTimeout(resl, 1000) );
             continue;
           }
+          result=await resp.json();
+console.log('result:', result);
+
           if( !(resp.status === 200) ){
             if(2 < retry){
               const err=new Error('status ' + resp.status);
               err.code='status-not-200';
-              err.result=await resp.json();
+              err.result=result;
               throw err;
             }
             retry++;
@@ -598,8 +602,6 @@ console.log('init:', init);
         throw err;
       }
       try {
-        const result=await resp.json();
-console.log('result:', result);
         const { content, }=result.output.find(a => a.type === 'message');
         const { text: json, }=content[0];
         const { parsed={}, actions=[], }=JSON.parse(json);
