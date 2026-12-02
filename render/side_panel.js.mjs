@@ -360,6 +360,7 @@ console.log('init:', init);
             if(2 < retry){
               const err=new Error('status ' + resp.status);
               err.code='status-not-200';
+              err.result=await resp.json();
               throw err;
             }
             retry++;
