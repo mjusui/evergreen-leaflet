@@ -362,7 +362,8 @@ console.log('result:', result);
 
           if( !(resp.status === 200) ){
             if(2 < retry){
-              const err=new Error('status ' + resp.status);
+              const { message, }=result.error;
+              const err=new Error('status ' + resp.status + ': ' + message);
               err.code='status-not-200';
               err.result=result;
               throw err;
