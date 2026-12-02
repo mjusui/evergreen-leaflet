@@ -784,9 +784,23 @@ console.log('vals:', vals);
       const guide=Starray.getInst('store-guide');
       const { title , desc, }=guide.list().find(a => a.id === guideid);
 
+      const step=Starray.getInst('store-step-' + guideid);
+      const keys=step.list().map(
+        a => a.keys.split('\\n')
+          .filter(a => a)
+      ).flat(1);
+
       const run=Starray.getInst('store-run-' + guideid);
       run.push({ inputs: {}, outputs: [], });
-      run.flatMap( (item, idx)=> 0 < idx ? [] : item);
+      run.flatMap( (item, idx)=>{
+        if(0 < idx){
+          return [];
+        }
+        return keys.reduce((result, key)=>{
+          result[key]=item[key];
+          return result;
+        }, {});
+      });
 
       page.open('display', 'template-runs',
         [ guideid, stepid, title, desc, ]);
