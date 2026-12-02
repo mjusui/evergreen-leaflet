@@ -376,7 +376,7 @@ console.log( (html`<!DOCTYOE html>
         <textarea id='textarea-keys' style='--cols: 5'
           name='keys' data-render6='value' cols='5'></textarea>
 
-        <label for='textarea-templ'>生成するテキスト</label> 
+        <label for='textarea-templ'>テンプレート</label> 
         <textarea id='textarea-templ' style='--cols: 5'
           name='templ' data-render7='value' cols='5'></textarea>
 

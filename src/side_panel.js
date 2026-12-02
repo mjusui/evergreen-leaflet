@@ -470,7 +470,7 @@ console.log('keys:', keys);
   const resolveRunWithLlm=async (llm, step, guideid)=>(
     await funnRun.pour(async (llm, step)=>{
       const { provider_url, provider_key, model, }=llm;
-      const { inst: instruction, url, }=step;
+      const { inst: instruction, /* url, */ }=step;
       const keys=step.keys.split('\n')
         .map(a => a.trim() ).filter(a => a);
 
@@ -480,6 +480,8 @@ console.log('keys:', keys);
         active: true,
         currentWindow: true,
       });
+      const { url, }=tab;
+
       const [{ result: html }]=await chrome.scripting.executeScript({
         target: { tabId: tab.id, },
         func: ()=> document.documentElement.outerHTML,
@@ -495,7 +497,7 @@ console.log('keys:', keys);
           model,
           input: [
             { role: 'developer', content: ([
-              '与えられたHTMLから自然言語で指示された情報を抽出してください。',
+              '作業1: 与えられたHTMLから自然言語で指示された情報を抽出してください。',
               '入力には以下の形式のJSONが含まれます。',
               '',
               '- instruction: 全体的な指示',
@@ -503,9 +505,9 @@ console.log('keys:', keys);
               '- url: 解析対象ページのURL',
               '- html: 解析対象のHTML',
               '',
-              '各keyに最も適合する文字列をHTMLから抽出すること。',
+              '各keyに最も適合する文字列を与えられたHTMLやコンテキストから抽出、生成すること。',
               '',
-              '抽出する文字列には以下のようなものがありますが、この限りではありません。',
+              '抽出、生成する文字列には以下のようなものがありますが、この限りではありません。',
               '- テキスト',
               '- URL',
               '- HTMLの一部',
@@ -515,7 +517,7 @@ console.log('keys:', keys);
               '指定されたkey以外は出力しないこと。',
               '抽出した値はparsedの形式で返すこと。',
               '',
-              'またinstructionにブラウザの操作が要求されている場合actionsの形式で操作の一覧を返すこと',
+              '作業2: またinstructionにブラウザの操作が要求されている場合actionsの形式で操作の一覧を返すこと',
               '操作には以下の種類が想定されています。',
               '',
               '- kind: click',
