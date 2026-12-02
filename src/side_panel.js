@@ -569,6 +569,8 @@ console.log('keys:', keys);
           }, },
         }),
       };
+console.log('init:', init);
+
       let resp=null;
       try{
         let retry=1;
