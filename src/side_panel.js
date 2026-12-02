@@ -1020,10 +1020,14 @@ console.log('vals:', vals);
         if(0 < idx){
           return [];
         }
-        return keys.reduce((result, key)=>{
-          result[key]=item[key];
+        const { inputs, }=item;
+
+        item.inputs=keys.reduce((result, key)=>{
+          result[key]=inputs[key];
           return result;
         }, {});
+
+        return item;
       });
 
       page.open('display', 'template-runs',
