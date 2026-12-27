@@ -354,7 +354,7 @@ console.log('init:', init);
           resp=await fetch(provider_url + '/v1/responses', init);
 
           if(resp.status === 429){
-            await new Promise(resl => setTimeout(resl, 1000) );
+            await new Promise(resl => setTimeout(resl, retry*1000) );
             continue;
           }
           result=await resp.json();
