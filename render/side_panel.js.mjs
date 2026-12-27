@@ -350,11 +350,17 @@ console.log('init:', init);
       let result=null;
       try{
         let retry=1;
+        const limit=3;
         while(retry){
           resp=await fetch(provider_url + '/v1/responses', init);
 
           if(resp.status === 429){
             await new Promise(resl => setTimeout(resl, retry*1000) );
+            if( !(retry < limit) ){
+              const err=new Error('retry ' + retry + ' times: limit exceeded');
+              err.code='retry-limit';
+              throw err;
+            }
             retry++;
             continue;
           }
