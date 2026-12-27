@@ -355,6 +355,7 @@ console.log('init:', init);
 
           if(resp.status === 429){
             await new Promise(resl => setTimeout(resl, retry*1000) );
+            retry++;
             continue;
           }
           result=await resp.json();
